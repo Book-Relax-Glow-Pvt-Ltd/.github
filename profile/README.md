@@ -8,8 +8,8 @@
 
 | Repository | Stack | Purpose |
 |---|---|---|
-| [`brg-api`](https://github.com/brg/brg-api) | Node.js | Backend — modular monolith. Auth, bookings, businesses, staff, payments, notifications, reports, AI. |
-| [`brg-web`](https://github.com/brg/brg-web) | React | Web apps — Admin panel, Business dashboard, Customer booking. Shared design system and API client live here. |
+| [`brg-api`](https://github.com/Book-Relax-Glow-Pvt-Ltd/BRG-Backend) | Node.js | Backend — modular monolith. Auth, bookings, businesses, staff, payments, notifications, reports, AI. |
+| [`brg-web`](https://github.com/Book-Relax-Glow-Pvt-Ltd/BRG-Frontend) | React | Web apps — Admin panel, Business dashboard, Customer booking. Shared design system and API client live here. |
 | [`brg-mobile`](https://github.com/brg/brg-mobile) | React Native | Mobile apps — Business PWA/app for daily operations, Customer app for discovery and booking. |
 
 ---
